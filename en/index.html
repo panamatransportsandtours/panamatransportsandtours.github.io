@@ -37,7 +37,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261202e" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261202f" />
 
   <!-- Structured Data (SEO & GEO/AIO: TravelAgency + OfferCatalog + FAQPage) -->
   <script type="application/ld+json">
@@ -327,6 +327,13 @@
     </div>
   </section>
 
+  <!-- ================= INTERACTIVE QUICK QUOTE WIDGET ================= -->
+  <section class="quick-quote-section" id="cotizador-rapido" aria-label="Instant Quick Quote">
+    <div class="container">
+      <div data-quick-quote data-default-service="pty-city" data-lang="en"></div>
+    </div>
+  </section>
+
   <!-- ================= SMART SEARCH & EXPERIENCE CATALOG ================= -->
   <section class="section" id="explorar">
     <div class="container">
@@ -441,7 +448,7 @@
         <aside class="quote-receipt-card" aria-live="polite">
           <div class="receipt-head">
             <div class="receipt-brand-row">
-              <img src="/assets/img/logo-ptt-transparent.png" alt="PTT Panama" class="receipt-brand-logo" width="38" height="38" />
+              <img src="/assets/img/logo-ptt-transparent.png" alt="PTT Panama" class="receipt-brand-logo" width="38" height="38" loading="lazy" decoding="async" />
               <h3 data-i18n="receiptTitle">Your Direct Quote Slip</h3>
             </div>
             <span class="receipt-ref-badge tabular" id="quote-ref-badge">Ref. PTT-26</span>
@@ -536,7 +543,7 @@
         <ul class="about-bullets" id="about-bullets"></ul>
       </div>
       <div class="about-visual about-visual-real">
-        <img src="/assets/img/real/real-viajeros-costa.jpg" alt="PTT Panama team with real travelers by the coast" loading="lazy" />
+        <img src="/assets/img/real/real-viajeros-costa.jpg" alt="PTT Panama team with real travelers by the coast" loading="lazy" decoding="async" />
         <div class="about-stat-badge">
           <strong>4.9 ★ · 24/7</strong>
           <span>Panamá Transports and Tours</span>
@@ -629,7 +636,7 @@
         <div class="footer-col">
           <div class="brand-lockup" style="margin-bottom: 14px;">
             <span class="brand-logo-badge brand-logo-badge-lg">
-              <img src="/assets/img/logo-ptt.png" alt="Official logo Panamá Transports and Tours PTT" width="48" height="48" />
+              <img src="/assets/img/logo-ptt.png" alt="Official logo Panamá Transports and Tours PTT" width="48" height="48" loading="lazy" decoding="async" />
             </span>
             <div class="brand-text">
               <span class="brand-name">Panamá Transports and Tours</span>
@@ -637,6 +644,16 @@
             </div>
           </div>
           <p data-i18n="footerMade" style="margin: 0; font-size: 0.88rem;">Crafted with interactive 3D spatial technology for a world-class Panama travel experience.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Services</h4>
+          <ul class="footer-links">
+            <li><a href="/en/tocumen-airport-transfer/">Tocumen Airport (PTY) Transfers</a></li>
+            <li><a href="/en/panama-canal-casco-antiguo-tour/">Panama Canal &amp; Casco Antiguo Tour</a></li>
+            <li><a href="/en/san-blas-day-tour/">San Blas Islands Day Tour</a></li>
+            <li><a href="/en/panama-stopover-tour/">Panama Stopover / Layover Tour</a></li>
+          </ul>
         </div>
 
         <div class="footer-col">
@@ -679,7 +696,7 @@
     <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
     <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">‹</button>
     <figure class="lightbox-figure">
-      <img id="lightbox-img" src="/assets/img/real/real-colon-odyssey.jpg" alt="" />
+      <img id="lightbox-img" src="/assets/img/real/real-colon-odyssey.jpg" alt="" loading="lazy" decoding="async" />
       <figcaption>
         <span class="lightbox-tag" id="lightbox-tag"></span>
         <span id="lightbox-caption"></span>
@@ -692,6 +709,20 @@
   <div class="floating-quote-bar" id="floating-quote-bar"></div>
   <div class="toast-notification" id="toast-notification" role="status" aria-live="polite"></div>
 
-  <script type="module" src="/assets/js/app.js?v=20261202d"></script>
+  <!-- ================= MOBILE STICKY CTA BAR (<768px) ================= -->
+  <nav class="mobile-sticky-cta" aria-label="Quick booking actions">
+    <a href="#cotizador-rapido" class="btn btn-outline">⚡ Quote</a>
+    <a
+      href="https://wa.me/50769975382?text=Hi%20PTT%20Panama%20%F0%9F%91%8B%20I%27d%20like%20to%20quote%20a%20private%20transfer%20or%20tour%20in%20Panama."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-whatsapp"
+      data-wa-service="mobile_sticky_home_en"
+    >
+      💬 WhatsApp 24/7
+    </a>
+  </nav>
+
+  <script type="module" src="/assets/js/app.js?v=20261202f"></script>
 </body>
 </html>

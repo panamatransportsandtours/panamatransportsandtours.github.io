@@ -18,14 +18,15 @@ import {
   REAL_GALLERY,
   TESTIMONIALS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202d';
-import { Panama3DScene } from './scene3d.js?v=20261202d';
+} from './data.js?v=20261202f';
+import { Panama3DScene } from './scene3d.js?v=20261202f';
 import {
   buildQuoteText,
   createInitialQuoteState,
   renderQuoteReceiptHTML,
   summarizeQuote,
-} from './quote.js?v=20261202d';
+} from './quote.js?v=20261202f';
+import './quick-quote.js?v=20261202f';
 
 const initialPageLang =
   document.documentElement.lang?.toLowerCase().startsWith('en') ||
@@ -627,7 +628,7 @@ function renderModal(expId) {
 
   body.innerHTML = `
     <div class="modal-hero">
-      <img src="${exp.image}" alt="${exp.title[lang]}" />
+      <img src="${exp.image}" alt="${exp.title[lang]}" loading="lazy" decoding="async" />
       <div class="modal-hero-overlay">
         <span class="badge-glass">${exp.region[lang]}</span>
         <h3>${exp.title[lang]}</h3>
@@ -804,7 +805,7 @@ function render3DSpotlight() {
 
   host.innerHTML = `
     <div class="spotlight-thumb">
-      <img src="${exp.image}" alt="${exp.shortTitle[lang]}" />
+      <img src="${exp.image}" alt="${exp.shortTitle[lang]}" fetchpriority="high" decoding="async" />
       <span class="spotlight-badge">${exp.badge[lang]}</span>
     </div>
     <div class="spotlight-body">
@@ -920,6 +921,13 @@ function renderCatalog(filteredList = getFilteredExperiences()) {
               <span>⏱ ${exp.durationLabel[lang]}</span>
               <span>✓ ${t.freeCancel}</span>
             </div>
+            ${
+              exp.landingUrl
+                ? `<a class="exp-guide-link" href="${exp.landingUrl[lang]}">${
+                    lang === 'en' ? 'Full service guide & FAQs →' : 'Ver página del servicio y FAQ →'
+                  }</a>`
+                : ''
+            }
 
             <div class="exp-footer">
               <div class="exp-quote-label">
@@ -1007,7 +1015,7 @@ function renderQuoteSection() {
               const selected = q.selectedTours.includes(exp.id);
               return `
                 <button type="button" class="q-tour-pill ${selected ? 'is-selected' : ''}" data-toggle-tour="${exp.id}">
-                  <img src="${exp.image}" alt="${exp.shortTitle[lang]}" />
+                  <img src="${exp.image}" alt="${exp.shortTitle[lang]}" loading="lazy" decoding="async" />
                   <div class="q-tour-info">
                     <strong>${exp.shortTitle[lang]}</strong>
                     <span>${exp.durationLabel[lang]} · ${exp.region[lang]}</span>

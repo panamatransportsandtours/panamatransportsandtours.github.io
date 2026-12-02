@@ -107,6 +107,7 @@ export const EXPERIENCES = [
   {
     id: 'city-tour',
     category: 'culture',
+    landingUrl: { es: '/tour-canal-casco-antiguo/', en: '/en/panama-canal-casco-antiguo-tour/' },
     image: '/assets/img/city-panama.jpg?v=2',
     durationHours: 5,
     durationLabel: { es: '4–5 horas', en: '4–5 hours' },
@@ -239,6 +240,7 @@ export const EXPERIENCES = [
   {
     id: 'san-blas',
     category: 'islands',
+    landingUrl: { es: '/tour-san-blas/', en: '/en/san-blas-day-tour/' },
     image: '/assets/img/san-blas.jpg',
     durationHours: 12,
     durationLabel: { es: '12 horas (Pasadía)', en: '12 hours (Full Day)' },
@@ -438,6 +440,7 @@ export const EXPERIENCES = [
   {
     id: 'shopping-city',
     category: 'shopping',
+    landingUrl: { es: '/tour-escala-panama-stopover/', en: '/en/panama-stopover-tour/' },
     image: '/assets/img/shopping-amador.jpg',
     durationHours: 6.5,
     durationLabel: { es: '6–7 horas', en: '6–7 hours' },
@@ -566,6 +569,7 @@ export const EXPERIENCES = [
   {
     id: 'vip-transfers',
     category: 'transfers',
+    landingUrl: { es: '/traslados-aeropuerto-tocumen/', en: '/en/tocumen-airport-transfer/' },
     image: '/assets/img/odyssey-amador-ptt.jpg',
     durationHours: 1,
     durationLabel: { es: '24/7 · Bajo Reserva', en: '24/7 · On Demand' },

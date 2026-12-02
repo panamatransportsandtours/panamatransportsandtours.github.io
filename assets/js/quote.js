@@ -12,7 +12,7 @@ import {
   PAYMENT_METHODS,
   QUOTE_ADDONS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202d';
+} from './data.js?v=20261202f';
 
 const AIRLINE_CODES = {
   CM: 'Copa Airlines',
