@@ -21,4 +21,22 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <url>
+    <loc>https://pttpanama.com/resenas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pttpanama.com/resenas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pttpanama.com/reviews/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pttpanama.com/resenas/" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pttpanama.com/reviews/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pttpanama.com/resenas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pttpanama.com/reviews/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pttpanama.com/resenas/" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -14,6 +14,7 @@ export const BRAND = {
   instagram: 'https://www.instagram.com/panamatransportsandtours?igsh=ejV6aHpiejNpc21k',
   facebook: 'https://www.facebook.com/share/1CyvPAFhpM/',
   tiktok: 'https://www.tiktok.com/@panamatransportandtours?_t=ZS-8zyCv7DqyAR&_r=1',
+  googleReviewUrl: 'https://g.page/r/Cf_OIYp_aVncECE/review',
   yearsExperience: 5,
 };
 
