@@ -10,7 +10,7 @@ export const BRAND = {
   phoneDisplay: '+507 6997-5382',
   phoneHref: '+50769975382',
   whatsappNumber: '50769975382',
-  email: 'info@pttpanama.com',
+  email: 'panamatransportsandtours@gmail.com',
   instagram: 'https://www.instagram.com/panamatransportsandtours?igsh=ejV6aHpiejNpc21k',
   facebook: 'https://www.facebook.com/share/1CyvPAFhpM/',
   tiktok: 'https://www.tiktok.com/@panamatransportandtours?_t=ZS-8zyCv7DqyAR&_r=1',

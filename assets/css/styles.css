@@ -3616,6 +3616,16 @@ section[id] {
   .hero-cta-row .btn {
     width: 100%;
   }
+  .contact-actions {
+    width: 100%;
+  }
+  .contact-actions .btn {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 0.8rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
   .spotlight-footer {
     flex-direction: column;
     align-items: flex-start;

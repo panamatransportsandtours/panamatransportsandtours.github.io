@@ -18,14 +18,14 @@ import {
   REAL_GALLERY,
   TESTIMONIALS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261126';
-import { Panama3DScene } from './scene3d.js?v=20261126';
+} from './data.js?v=20261202c';
+import { Panama3DScene } from './scene3d.js?v=20261202c';
 import {
   buildQuoteText,
   createInitialQuoteState,
   renderQuoteReceiptHTML,
   summarizeQuote,
-} from './quote.js?v=20261126';
+} from './quote.js?v=20261202c';
 
 const appState = {
   lang: localStorage.getItem('ptt_lang') === 'en' ? 'en' : 'es',
