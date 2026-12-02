@@ -18,14 +18,14 @@ import {
   REAL_GALLERY,
   TESTIMONIALS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202f';
-import { Panama3DScene } from './scene3d.js?v=20261202f';
+} from './data.js?v=20261202h';
+import { Panama3DScene } from './scene3d.js?v=20261202h';
 import {
   buildQuoteText,
   createInitialQuoteState,
   renderQuoteReceiptHTML,
   summarizeQuote,
-} from './quote.js?v=20261202f';
+} from './quote.js?v=20261202h';
 import './quick-quote.js?v=20261202f';
 
 const initialPageLang =

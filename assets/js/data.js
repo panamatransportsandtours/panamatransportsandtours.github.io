@@ -11,7 +11,7 @@ export const BRAND = {
   phoneHref: '+50769975382',
   whatsappNumber: '50769975382',
   email: 'panamatransportsandtours@gmail.com',
-  instagram: 'https://www.instagram.com/panamatransportsandtours?igsh=ejV6aHpiejNpc21k',
+  instagram: 'https://www.instagram.com/panamatransportsandtours1/',
   facebook: 'https://www.facebook.com/share/1CyvPAFhpM/',
   tiktok: 'https://www.tiktok.com/@panamatransportandtours?_t=ZS-8zyCv7DqyAR&_r=1',
   googleReviewUrl: 'https://g.page/r/Cf_OIYp_aVncECE/review',
