@@ -413,7 +413,7 @@ section[id] {
   text-decoration: none;
   color: #fff;
   flex-shrink: 0;
-  transition: color 0.3s var(--ease-ios);
+  transition: color 0.18s var(--ease-ios);
 }
 
 .site-header.is-light-surface .brand-lockup {
@@ -2452,10 +2452,11 @@ section[id] {
   gap: 8px;
 }
 
-/* Preserved wrapping guard so all 5 payment card buttons fit cleanly inside pill borders */
+/* Preserved wrapping guard + balanced lines so all 5 payment card buttons fit cleanly inside pill borders */
 .payment-card .btn {
   white-space: normal;
   text-align: center;
+  text-wrap: balance;
   line-height: 1.25;
   padding: 9px 12px;
   font-size: 0.78rem;

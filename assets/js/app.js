@@ -112,7 +112,8 @@ function init3DScene() {
         const isMatch = filteredSet.has(id);
         const underLeftHud = isDesktopHud && pt.x < hostW * 0.35 && pt.y < hostH * 0.66;
         const underRightHud = isDesktopHud && pt.x > hostW * 0.7 && pt.y < hostH * 0.64;
-        const occluded = !isActive && (underLeftHud || underRightHud);
+        const underMobileHud = !isDesktopHud && pt.y < hostH * 0.48;
+        const occluded = !isActive && (underLeftHud || underRightHud || underMobileHud);
         el.style.transform = `translate3d(${pt.x}px, ${pt.y}px, 0) translate(-50%, -100%)`;
         el.style.opacity = isActive ? '1' : occluded ? '0.16' : isMatch ? '0.9' : '0.28';
         el.style.pointerEvents = occluded ? 'none' : 'auto';
