@@ -4277,6 +4277,10 @@ section[id] {
   box-shadow: var(--glass-shadow-md);
 }
 
+.landing-hero-copy {
+  min-width: 0;
+}
+
 .landing-hero-copy h1 {
   margin: 0 0 14px;
   font-family: var(--font-display);
@@ -4510,18 +4514,18 @@ section[id] {
 
 @media (max-width: 960px) {
   .qq-controls-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .landing-hero-card,
   .landing-split-panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .landing-bento-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .landing-photo-strip,
   .landing-related-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -4538,7 +4542,7 @@ section[id] {
     bottom: max(10px, env(safe-area-inset-bottom));
     z-index: 65;
     display: grid;
-    grid-template-columns: 0.92fr 1.28fr;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.28fr);
     gap: 8px;
     padding: 8px;
     border-radius: 999px;
@@ -4564,20 +4568,51 @@ section[id] {
   }
 
   .landing-shell {
+    width: calc(100% - 20px);
+    max-width: calc(100% - 20px);
     padding-bottom: 40px;
   }
 
+  .landing-shell > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .landing-hero-card {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 18px 16px;
+    gap: 18px;
+    border-radius: 24px;
+    max-width: 100%;
+  }
+
+  .landing-hero-copy h1 {
+    font-size: 1.62rem;
+    line-height: 1.12;
+  }
+
+  .landing-hero-copy p {
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+  }
+
+  .landing-hero-copy .eyebrow,
+  .qq-eyebrow,
+  .qq-fleet-pill {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+    text-align: left;
+  }
+
   .landing-bento-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .landing-topbar {
     width: calc(100% - 20px);
+    max-width: calc(100% - 20px);
     padding: 6px 8px;
-  }
-
-  .landing-shell {
-    width: calc(100% - 20px);
   }
 
   .landing-topbar .nav-cta-desktop,
@@ -4585,9 +4620,33 @@ section[id] {
     display: none;
   }
 
+  .landing-glass-box,
+  .landing-bento-card,
+  .qq-card,
+  .qq-field {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .qq-card {
+    padding: 18px 16px;
+    border-radius: 24px;
+  }
+
+  .qq-summary-bar {
+    padding: 14px;
+  }
+
   .qq-submit-btn,
   .landing-hero-actions .btn {
     width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    text-wrap: balance;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    line-height: 1.28;
   }
 }
 
