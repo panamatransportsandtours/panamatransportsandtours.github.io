@@ -191,11 +191,16 @@ function bindGlobalNavigation() {
   });
 
   const header = document.getElementById('site-header');
+  const heroEl = document.getElementById('inicio');
   const onScroll = () => {
-    header?.classList.toggle('is-scrolled', window.scrollY > 28);
+    const y = window.scrollY;
+    header?.classList.toggle('is-scrolled', y > 24);
+    const lightThreshold = heroEl ? Math.max(240, heroEl.offsetHeight - 92) : 640;
+    header?.classList.toggle('is-light-surface', y > lightThreshold);
     updateFloatingQuoteVisibility();
   };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 
   const quoteSectionEl = document.getElementById('cotizador');
