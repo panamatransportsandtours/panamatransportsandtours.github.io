@@ -18,17 +18,24 @@ import {
   REAL_GALLERY,
   TESTIMONIALS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202c';
-import { Panama3DScene } from './scene3d.js?v=20261202c';
+} from './data.js?v=20261202d';
+import { Panama3DScene } from './scene3d.js?v=20261202d';
 import {
   buildQuoteText,
   createInitialQuoteState,
   renderQuoteReceiptHTML,
   summarizeQuote,
-} from './quote.js?v=20261202c';
+} from './quote.js?v=20261202d';
+
+const initialPageLang =
+  document.documentElement.lang?.toLowerCase().startsWith('en') ||
+  window.location.pathname === '/en' ||
+  window.location.pathname.startsWith('/en/')
+    ? 'en'
+    : 'es';
 
 const appState = {
-  lang: localStorage.getItem('ptt_lang') === 'en' ? 'en' : 'es',
+  lang: initialPageLang,
   activeExpId: 'city-tour',
   filters: {
     query: '',
@@ -171,8 +178,16 @@ function bindGlobalNavigation() {
     btn.addEventListener('click', () => {
       const nextLang = btn.dataset.langBtn;
       if (nextLang === appState.lang) return;
-      appState.lang = nextLang;
       localStorage.setItem('ptt_lang', nextLang);
+      if (window.location.protocol.startsWith('http')) {
+        const hash = window.location.hash || '';
+        const targetPath = nextLang === 'en' ? '/en/' : '/';
+        if (window.location.pathname !== targetPath) {
+          window.location.assign(`${targetPath}${hash}`);
+          return;
+        }
+      }
+      appState.lang = nextLang;
       document.documentElement.lang = nextLang;
       renderAll();
     });

@@ -11,7 +11,7 @@
 // ============================================================================
 
 import * as THREE from '../vendor/three.module.min.js';
-import { EXPERIENCES } from './data.js?v=20261202c';
+import { EXPERIENCES } from './data.js?v=20261202d';
 
 const ATMOSPHERES = {
   day: {
@@ -229,7 +229,7 @@ export class Panama3DScene {
   renderFallback() {
     this.container.innerHTML = `
       <div class="scene-fallback">
-        <img src="assets/img/city-panama.jpg" alt="Panamá" />
+        <img src="/assets/img/city-panama.jpg?v=2" alt="Panamá" />
       </div>
     `;
   }

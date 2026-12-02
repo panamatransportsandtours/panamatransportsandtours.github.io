@@ -106,7 +106,7 @@ export const EXPERIENCES = [
   {
     id: 'city-tour',
     category: 'culture',
-    image: 'assets/img/city-panama.jpg?v=2',
+    image: '/assets/img/city-panama.jpg?v=2',
     durationHours: 5,
     durationLabel: { es: '4–5 horas', en: '4–5 hours' },
     rating: 4.9,
@@ -173,7 +173,7 @@ export const EXPERIENCES = [
   {
     id: 'colon-cruise',
     category: 'cruise',
-    image: 'assets/img/colon-cruise.jpg?v=2',
+    image: '/assets/img/colon-cruise.jpg?v=2',
     durationHours: 6,
     durationLabel: { es: '4–8 horas · Horario Crucero', en: '4–8 hours · Cruise Schedule' },
     rating: 4.98,
@@ -238,7 +238,7 @@ export const EXPERIENCES = [
   {
     id: 'san-blas',
     category: 'islands',
-    image: 'assets/img/san-blas.jpg',
+    image: '/assets/img/san-blas.jpg',
     durationHours: 12,
     durationLabel: { es: '12 horas (Pasadía)', en: '12 hours (Full Day)' },
     rating: 4.95,
@@ -305,7 +305,7 @@ export const EXPERIENCES = [
   {
     id: 'monkey-island',
     category: 'nature',
-    image: 'assets/img/monkey-island.jpg',
+    image: '/assets/img/monkey-island.jpg',
     durationHours: 3.5,
     durationLabel: { es: '3–4 horas', en: '3–4 hours' },
     rating: 4.9,
@@ -370,7 +370,7 @@ export const EXPERIENCES = [
   {
     id: 'valle-anton',
     category: 'nature',
-    image: 'assets/img/valle-anton.jpg',
+    image: '/assets/img/valle-anton.jpg',
     durationHours: 9,
     durationLabel: { es: '8–10 horas (Día Completo)', en: '8–10 hours (Full Day)' },
     rating: 4.92,
@@ -437,7 +437,7 @@ export const EXPERIENCES = [
   {
     id: 'shopping-city',
     category: 'shopping',
-    image: 'assets/img/shopping-amador.jpg',
+    image: '/assets/img/shopping-amador.jpg',
     durationHours: 6.5,
     durationLabel: { es: '6–7 horas', en: '6–7 hours' },
     rating: 4.85,
@@ -502,7 +502,7 @@ export const EXPERIENCES = [
   {
     id: 'canal-metropolitano',
     category: 'nature',
-    image: 'assets/img/miraflores-real.jpg',
+    image: '/assets/img/miraflores-real.jpg',
     durationHours: 4.5,
     durationLabel: { es: '4–5 horas', en: '4–5 hours' },
     rating: 4.94,
@@ -565,7 +565,7 @@ export const EXPERIENCES = [
   {
     id: 'vip-transfers',
     category: 'transfers',
-    image: 'assets/img/odyssey-amador-ptt.jpg',
+    image: '/assets/img/odyssey-amador-ptt.jpg',
     durationHours: 1,
     durationLabel: { es: '24/7 · Bajo Reserva', en: '24/7 · On Demand' },
     rating: 4.97,
@@ -750,73 +750,73 @@ export const QUOTE_ADDONS = [
 // Authentic real photos provided by PTT Panama (12-card categorized showcase + Lightbox)
 export const REAL_GALLERY = [
   {
-    src: 'assets/img/real/real-casco-catedral.jpg',
+    src: '/assets/img/real/real-casco-catedral.jpg',
     group: 'casco',
     tag: { es: 'Casco Viejo · Catedral', en: 'Casco Viejo · Cathedral' },
     caption: { es: 'Catedral Basílica Santa María la Antigua en Plaza Mayor, Casco Viejo (Patrimonio UNESCO)', en: 'Santa María la Antigua Cathedral at Plaza Mayor, Casco Viejo (UNESCO Heritage)' },
   },
   {
-    src: 'assets/img/real/real-casco-plaza-francia.jpg',
+    src: '/assets/img/real/real-casco-plaza-francia.jpg',
     group: 'casco',
     tag: { es: 'Casco Viejo · Plaza de Francia', en: 'Casco Viejo · Plaza de Francia' },
     caption: { es: 'Monumental Plaza de Francia, arcos coloniales y obelisco histórico en nuestro City Tour', en: 'Historic Plaza de Francia white colonial arches & obelisk on our City Tour' },
   },
   {
-    src: 'assets/img/real/real-casco-odyssey.jpg',
+    src: '/assets/img/real/real-casco-odyssey.jpg',
     group: 'casco',
     tag: { es: 'Casco Viejo · Unidad PTT', en: 'Casco Viejo · PTT Fleet' },
     caption: { es: 'Nuestra Honda Odyssey ejecutiva PTT frente a la Catedral Metropolitana en el Casco Viejo', en: 'Our private PTT executive Honda Odyssey in front of the Cathedral in Casco Viejo' },
   },
   {
-    src: 'assets/img/real/real-colon-odyssey.jpg',
+    src: '/assets/img/real/real-colon-odyssey.jpg',
     group: 'cruise',
     tag: { es: 'Cruceros Colón · Caribe', en: 'Colón Cruise Port' },
     caption: { es: 'Honda Odyssey VIP de PTT recibiendo pasajeros frente al crucero en el Puerto de Colón', en: 'PTT VIP Honda Odyssey greeting cruise passengers at Colón Cruise Port' },
   },
   {
-    src: 'assets/img/real/real-crucero-amador.jpg',
+    src: '/assets/img/real/real-crucero-amador.jpg',
     group: 'cruise',
     tag: { es: 'Cruceros Amador · Pacífico', en: 'Amador Cruise Terminal' },
     caption: { es: 'Terminal de Cruceros de Panamá en Amador (Isla Perico) con cruceros del Pacífico', en: 'Panama Cruise Terminal in Amador (Isla Perico) welcoming Pacific cruise ships' },
   },
   {
-    src: 'assets/img/real/real-amador-odyssey.jpg',
+    src: '/assets/img/real/real-amador-odyssey.jpg',
     group: 'cruise',
     tag: { es: 'Flota VIP · Honda Odyssey', en: 'VIP Fleet · Honda Odyssey' },
     caption: { es: 'Nuestra Honda Odyssey VIP identificada con letrero oficial PTT en la Calzada de Amador', en: 'Our VIP Honda Odyssey with official PTT welcome sign along Amador Causeway' },
   },
   {
-    src: 'assets/img/real/real-miraflores.jpg',
+    src: '/assets/img/real/real-miraflores.jpg',
     group: 'canal',
     tag: { es: 'Canal de Panamá', en: 'Panama Canal' },
     caption: { es: 'Tránsito de buque en las Esclusas de Miraflores durante nuestro City Tour', en: 'Vessel transiting Miraflores Locks on our Panama City Tour' },
   },
   {
-    src: 'assets/img/real/real-familia-canal.jpg',
+    src: '/assets/img/real/real-familia-canal.jpg',
     group: 'canal',
     tag: { es: 'Familias en el Canal', en: 'Families at the Canal' },
     caption: { es: 'Recuerdos inolvidables desde el mirador panorámico de las esclusas del Canal', en: 'Unforgettable family moments from the Panama Canal locks overlook' },
   },
   {
-    src: 'assets/img/real/real-cliente-ptt-tornillo.jpg',
+    src: '/assets/img/real/real-cliente-ptt-tornillo.jpg',
     group: 'canal',
     tag: { es: 'Marca PTT · Skyline', en: 'PTT Brand · Skyline' },
     caption: { es: 'Viajeros felices con el letrero PTT frente a la icónica Torre F&F "El Tornillo"', en: 'Happy travelers with our PTT sign in front of iconic F&F "El Tornillo" Tower' },
   },
   {
-    src: 'assets/img/real/real-gastronomia.jpg',
+    src: '/assets/img/real/real-gastronomia.jpg',
     group: 'flavors',
     tag: { es: 'Gastronomía Local', en: 'Local Gastronomy' },
     caption: { es: 'Sabores auténticos de Panamá: langosta, pescado frito, almejas y patacones', en: 'Authentic Panamanian flavors: fresh lobster, fried fish, clams & patacones' },
   },
   {
-    src: 'assets/img/real/real-cafe-panama.jpg',
+    src: '/assets/img/real/real-cafe-panama.jpg',
     group: 'flavors',
     tag: { es: 'Parada SpotCafé', en: 'SpotCafé Stop' },
     caption: { es: 'Parada de nuestro City Tour en SpotCafé: café de especialidad de Boquete y Río Sereno', en: 'City Tour stop at SpotCafé: authentic Boquete & Río Sereno specialty coffee' },
   },
   {
-    src: 'assets/img/real/real-pescado-patacones.jpg',
+    src: '/assets/img/real/real-pescado-patacones.jpg',
     group: 'flavors',
     tag: { es: 'Mariscos Frescos', en: 'Fresh Seafood' },
     caption: { es: 'Almuerzo típico panameño con pescado frito crujiente, patacones y cazuela de mariscos', en: 'Traditional Panamanian lunch with crispy fried fish, patacones & seafood skillet' },
@@ -862,22 +862,52 @@ export const TESTIMONIALS = [
 export const FAQS = [
   {
     q: {
-      es: '¿Cómo obtengo el precio exacto de mi tour o traslado?',
-      en: 'How do I get the exact price for my tour or transfer?',
+      es: '¿Ofrecen traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) y qué pasa si mi vuelo se retrasa?',
+      en: 'Do you offer 24/7 private transfers from Tocumen Airport (PTY), and what if my flight is delayed?',
     },
     a: {
-      es: 'Todas nuestras tarifas se cotizan directamente con nosotros vía WhatsApp (+507 6997-5382) para darte el mejor precio real según fecha, cantidad de viajeros, lugar de recogida y si combinas varios servicios. Usa el cotizador arriba para enviar tu solicitud completa en 1 clic.',
-      en: 'All rates are quoted directly with us via WhatsApp (+507 6997-5382) so you always receive the best real-time rate tailored to your date, group size, pickup point, and multi-tour bundles. Use our quote builder above to send your request in 1 click.',
+      es: 'Sí. Operamos traslados privados las 24 horas, los 7 días de la semana desde el Aeropuerto Internacional de Tocumen (PTY) hacia hoteles, Airbnb y residencias en Ciudad de Panamá, playas y puertos de cruceros. Monitoreamos tu número de vuelo en tiempo real y ajustamos la llegada de tu chofer sin cargos adicionales por demora.',
+      en: 'Yes. We operate 24/7 private transfers from Tocumen International Airport (PTY) to Panama City hotels, Airbnbs, beaches, and cruise ports. We track your flight number in real time and automatically adjust your chauffeur’s arrival time at zero extra cost if your flight is delayed.',
     },
   },
   {
     q: {
-      es: '¿Hacen recogidas en el Puerto de Cruceros de Colón?',
-      en: 'Do you offer pickups directly at Colón Cruise Port?',
+      es: '¿Qué incluyen los tours privados al Canal de Panamá, Casco Antiguo, San Blas y Lago Gatún?',
+      en: 'What is included in your private tours to the Panama Canal, Casco Antiguo, San Blas, and Gatun Lake?',
     },
     a: {
-      es: 'Sí. Recibimos pasajeros directamente en el Puerto de Cruceros de Colón (Colón 2000 / Home Port) tanto para excursiones a Agua Clara y Ciudad de Panamá (con regreso puntual garantizado al barco) como para traslados hacia hoteles y Aeropuerto de Tocumen (PTY).',
-      en: 'Yes! We meet cruise guests directly at Colón Cruise Port (Colón 2000 / Home Port) for both private shore excursions to Agua Clara & Panama City (with guaranteed on-time return to your ship) and transfers to hotels or Tocumen Airport (PTY).',
+      es: 'Todos nuestros tours privados incluyen recogida y retorno puerta a puerta en tu hotel, Airbnb, aeropuerto o puerto en vehículos ejecutivos con aire acondicionado (como nuestra Honda Odyssey VIP), conductor-guía local bilingüe (español/inglés), agua fría y paradas fotográficas flexibles a tu ritmo. En tours como San Blas e Isla de los Monos coordinamos además lancha local, entradas comarcales e itinerario completo.',
+      en: 'Every private tour includes door-to-door pickup and drop-off at your hotel, Airbnb, airport, or cruise port in modern A/C executive vehicles (such as our VIP Honda Odyssey), a bilingual local driver-guide (English/Spanish), chilled bottled water, and flexible photo stops at your pace. For San Blas and Monkey Island (Gatun Lake), we also coordinate local boats, comarca access, and full logistics.',
+    },
+  },
+  {
+    q: {
+      es: '¿Tienen tours diseñados para escalas (Stopover / Layover) en el Aeropuerto de Tocumen (PTY)?',
+      en: 'Do you offer tours designed for layovers (Stopover) at Tocumen Airport (PTY)?',
+    },
+    a: {
+      es: 'Sí. Si tienes una escala de 6 horas o más en Tocumen (PTY) o un Copa Stopover en Panamá, organizamos recorridos a medida al Canal de Panamá (Miraflores), Casco Antiguo, Calzada de Amador, Albrook Mall o Lago Gatún con recogida y regreso puntual garantizado a la terminal. Tu equipaje viaja resguardado de forma segura dentro de tu vehículo privado.',
+      en: 'Yes. If you have a 6+ hour layover at Tocumen Airport (PTY) or a Copa Airlines Panama Stopover, we run custom tours to the Panama Canal (Miraflores Locks), Casco Antiguo, Amador Causeway, Albrook Mall, or Gatun Lake with guaranteed on-time return to your terminal. Your luggage stays safely locked inside your private vehicle.',
+    },
+  },
+  {
+    q: {
+      es: '¿Cómo puedo cotizar y reservar mi traslado o tour privado por WhatsApp?',
+      en: 'How can I get a quote and book my private transfer or tour via WhatsApp?',
+    },
+    a: {
+      es: 'Usa nuestro cotizador en esta web para elegir tu ruta o tour, fecha, cantidad de personas y forma de pago preferida (PayPal, tarjeta, Yappy, transferencia ACH o efectivo USD), o escríbenos directo al WhatsApp +507 6997-5382. Respondemos en minutos 24/7 con tu tarifa exacta sin intermediarios y confirmación inmediata.',
+      en: 'Use the quote builder on this page to select your transfer route or tour, date, group size, and preferred payment method (PayPal, card, Yappy, ACH bank transfer, or USD cash), or message us directly on WhatsApp at +507 6997-5382. We reply within minutes 24/7 with your exact direct rate, no middlemen, and instant booking confirmation.',
+    },
+  },
+  {
+    q: {
+      es: '¿Hacen recogidas en el Puerto de Cruceros de Colón y Terminal de Amador?',
+      en: 'Do you offer pickups at Colón Cruise Port and Amador Cruise Terminal?',
+    },
+    a: {
+      es: 'Sí. Recibimos pasajeros directamente en el Puerto de Cruceros de Colón (Colón 2000 / Home Port) y en la Terminal de Cruceros de Amador (Pacífico) tanto para excursiones privadas con regreso puntual garantizado al barco como para traslados hacia hoteles y Aeropuerto de Tocumen (PTY).',
+      en: 'Yes. We meet cruise passengers directly at Colón Cruise Port (Colón 2000 / Home Port) and Panama Cruise Terminal Amador (Pacific) for private shore excursions with guaranteed on-time return to your ship, as well as direct transfers to hotels or Tocumen Airport (PTY).',
     },
   },
   {
@@ -888,26 +918,6 @@ export const FAQS = [
     a: {
       es: 'Es obligatorio presentar tu pasaporte original físico (cédula original solo para ciudadanos o residentes panameños) en el puesto de control comarcal. Lleva bloqueador biodegradable, traje de baño, toalla y ropa seca para el retorno.',
       en: 'You must bring your original physical passport (copies are not accepted at the Guna Yala border checkpoint). Bring reef-safe sunscreen, swimwear, towel, and dry clothes for the ride back.',
-    },
-  },
-  {
-    q: {
-      es: 'Tengo una escala (layover) en Tocumen (PTY). ¿Cuántas horas necesito para un tour?',
-      en: 'I have a layover at Tocumen Airport (PTY). How many hours do I need for a tour?',
-    },
-    a: {
-      es: 'Con 6 horas o más entre vuelos puedes disfrutar nuestro City Tour Express (Canal + Casco Viejo) o Isla de los Monos con recogida y retorno garantizado directo en la terminal. Tus maletas viajan seguras dentro del vehículo.',
-      en: 'With 6+ hours between flights, you can comfortably enjoy our Express City Tour (Canal + Casco Viejo) or Monkey Island with guaranteed pickup & return directly at the terminal. Luggage stays safely locked in your private vehicle.',
-    },
-  },
-  {
-    q: {
-      es: '¿Qué pasa si mi vuelo se retrasa en el Aeropuerto de Tocumen?',
-      en: 'What happens if my flight into Tocumen Airport is delayed?',
-    },
-    a: {
-      es: 'Monitoreamos tu número de vuelo en tiempo real. Si tu vuelo llega tarde, ajustamos automáticamente la hora de tu chofer sin cargos adicionales por demora.',
-      en: 'We monitor your flight number in real time. If your flight is delayed, we automatically adjust your chauffeur’s dispatch time at zero extra charge.',
     },
   },
 ];

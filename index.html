@@ -3,26 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PTT Panamá | Tours 3D, Canal de Panamá, Cruceros Colón, San Blas y Traslados VIP</title>
+  <title>Transporte Privado Aeropuerto Tocumen (PTY) y Tours en Panamá | PTT</title>
   <meta
     name="description"
-    content="Panamá Transports and Tours (PTT): Explora Panamá en mapa 3D interactivo y cotiza directo por WhatsApp City Tour, Puerto de Cruceros de Colón, San Blas, Isla de los Monos, Valle de Antón y traslados privados 24/7."
+    content="Traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) a hoteles y Airbnb en Ciudad de Panamá. Tours privados al Canal (Miraflores), Casco Antiguo, San Blas y Lago Gatún. ¡Reserva por WhatsApp!"
   />
-  <meta property="og:title" content="PTT Panamá — Explora Panamá en 3D y Cotiza Directo por WhatsApp" />
+  <meta property="og:site_name" content="Panamá Transports and Tours (PTT)" />
+  <meta property="og:locale" content="es_PA" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Transporte Privado Aeropuerto Tocumen (PTY) y Tours en Panamá | PTT" />
   <meta
     property="og:description"
-    content="Plataforma turística 3D de Panamá Transports and Tours: buscador inteligente, cotización directa por WhatsApp y atención local 24/7."
+    content="Traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) a hoteles y Airbnb en Ciudad de Panamá. Tours privados al Canal (Miraflores), Casco Antiguo, San Blas y Lago Gatún. ¡Reserva por WhatsApp!"
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pttpanama.com/" />
   <meta property="og:image" content="https://pttpanama.com/assets/img/city-panama.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="PTT Panamá — Explora Panamá en 3D y Cotiza Directo por WhatsApp" />
-  <meta name="twitter:description" content="Tours 3D, Canal de Panamá, Casco Viejo, Puertos de Cruceros (Colón & Amador), San Blas y Traslados VIP 24/7." />
+  <meta name="twitter:title" content="Transporte Privado Aeropuerto Tocumen (PTY) y Tours en Panamá | PTT" />
+  <meta name="twitter:description" content="Traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) y tours privados al Canal de Panamá, Casco Antiguo, San Blas y Lago Gatún." />
   <meta name="twitter:image" content="https://pttpanama.com/assets/img/city-panama.jpg" />
+  <link rel="canonical" href="https://pttpanama.com/" />
+  <link rel="alternate" hreflang="es" href="https://pttpanama.com/" />
+  <link rel="alternate" hreflang="en" href="https://pttpanama.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://pttpanama.com/" />
   <meta name="theme-color" content="#07162a" />
-  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/img/logo-ptt.png" />
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/img/logo-ptt.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,22 +37,163 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261202c" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261202d" />
 
-  <!-- Structured Data (SEO: TravelAgency) -->
+  <!-- Structured Data (SEO & GEO/AIO: TravelAgency + OfferCatalog + FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "TravelAgency",
-    "name": "Panamá Transports and Tours (PTT)",
-    "url": "https://pttpanama.com/",
-    "telephone": "+507-6997-5382",
-    "email": "panamatransportsandtours@gmail.com",
-    "areaServed": ["Panama City", "Colón Cruise Port", "San Blas", "El Valle de Antón", "Tocumen Airport"],
-    "sameAs": [
-      "https://www.instagram.com/panamatransportsandtours?igsh=ejV6aHpiejNpc21k",
-      "https://www.facebook.com/share/1CyvPAFhpM/",
-      "https://www.tiktok.com/@panamatransportandtours?_t=ZS-8zyCv7DqyAR&_r=1"
+    "@graph": [
+      {
+        "@type": "TravelAgency",
+        "@id": "https://pttpanama.com/#agency",
+        "name": "Panamá Transports and Tours (PTT)",
+        "alternateName": "PTT Panamá",
+        "description": "Traslados privados 24/7 desde el Aeropuerto Internacional de Tocumen (PTY) a hoteles y Airbnb en Ciudad de Panamá, y tours privados al Canal de Panamá (Miraflores), Casco Antiguo, San Blas, Lago Gatún y Puertos de Cruceros.",
+        "url": "https://pttpanama.com/",
+        "logo": "https://pttpanama.com/assets/img/logo-ptt.png",
+        "image": "https://pttpanama.com/assets/img/city-panama.jpg",
+        "telephone": "+507-6997-5382",
+        "email": "panamatransportsandtours@gmail.com",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ciudad de Panamá",
+          "addressCountry": "PA"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "areaServed": [
+          "Ciudad de Panamá",
+          "Panamá",
+          "Aeropuerto Internacional de Tocumen (PTY)",
+          "Canal de Panamá",
+          "Casco Antiguo",
+          "Puerto de Cruceros de Colón",
+          "San Blas (Guna Yala)",
+          "Lago Gatún",
+          "El Valle de Antón"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/panamatransportsandtours?igsh=ejV6aHpiejNpc21k",
+          "https://www.facebook.com/share/1CyvPAFhpM/",
+          "https://www.tiktok.com/@panamatransportandtours?_t=ZS-8zyCv7DqyAR&_r=1"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de Transporte Privado y Tours en Panamá",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Traslado Privado Aeropuerto Tocumen (PTY) 24/7",
+                "description": "Transporte privado puerta a puerta desde el Aeropuerto Internacional de Tocumen (PTY) hacia hoteles, Airbnb y puertos en Ciudad de Panamá con seguimiento de vuelo en tiempo real."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tour Privado Canal de Panamá (Miraflores) y Casco Antiguo",
+                "description": "City Tour privado guiado por las Esclusas de Miraflores del Canal de Panamá, Casco Antiguo, Calzada de Amador y miradores icónicos."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tour Privado a San Blas (Guna Yala)",
+                "description": "Excursión de día completo a las islas caribeñas de San Blas con transporte 4x4 desde Ciudad de Panamá, lancha local, piscina natural y entradas comarcales."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tour Lago Gatún e Isla de los Monos",
+                "description": "Expedición ecológica en bote por el Lago Gatún del Canal de Panamá con avistamiento de monos cariblancos, aulladores y fauna tropical."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Transporte Ejecutivo por Horas y Stopover / Albrook Mall",
+                "description": "Chofer privado bilingüe por horas para ejecutivos, compras en Albrook Mall o Multiplaza, y tours de escala (Stopover) desde el Aeropuerto de Tocumen (PTY)."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://pttpanama.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Ofrecen traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) y qué pasa si mi vuelo se retrasa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Operamos traslados privados las 24 horas, los 7 días de la semana desde el Aeropuerto Internacional de Tocumen (PTY) hacia hoteles, Airbnb y residencias en Ciudad de Panamá, playas y puertos de cruceros. Monitoreamos tu número de vuelo en tiempo real y ajustamos la llegada de tu chofer sin cargos adicionales por demora."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluyen los tours privados al Canal de Panamá, Casco Antiguo, San Blas y Lago Gatún?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Todos nuestros tours privados incluyen recogida y retorno puerta a puerta en tu hotel, Airbnb, aeropuerto o puerto en vehículos ejecutivos con aire acondicionado (como nuestra Honda Odyssey VIP), conductor-guía local bilingüe (español/inglés), agua fría y paradas fotográficas flexibles a tu ritmo. En tours como San Blas e Isla de los Monos coordinamos además lancha local, entradas comarcales e itinerario completo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Tienen tours diseñados para escalas (Stopover / Layover) en el Aeropuerto de Tocumen (PTY)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Si tienes una escala de 6 horas o más en Tocumen (PTY) o un Copa Stopover en Panamá, organizamos recorridos a medida al Canal de Panamá (Miraflores), Casco Antiguo, Calzada de Amador, Albrook Mall o Lago Gatún con recogida y regreso puntual garantizado a la terminal. Tu equipaje viaja resguardado de forma segura dentro de tu vehículo privado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo cotizar y reservar mi traslado o tour privado por WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usa nuestro cotizador en esta web para elegir tu ruta o tour, fecha, cantidad de personas y forma de pago preferida (PayPal, tarjeta, Yappy, transferencia ACH o efectivo USD), o escríbenos directo al WhatsApp +507 6997-5382. Respondemos en minutos 24/7 con tu tarifa exacta sin intermediarios y confirmación inmediata."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hacen recogidas en el Puerto de Cruceros de Colón y Terminal de Amador?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Recibimos pasajeros directamente en el Puerto de Cruceros de Colón (Colón 2000 / Home Port) y en la Terminal de Cruceros de Amador (Pacífico) tanto para excursiones privadas con regreso puntual garantizado al barco como para traslados hacia hoteles y Aeropuerto de Tocumen (PTY)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué necesito llevar para el tour a San Blas (Guna Yala)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es obligatorio presentar tu pasaporte original físico (cédula original solo para ciudadanos o residentes panameños) en el puesto de control comarcal. Lleva bloqueador biodegradable, traje de baño, toalla y ropa seca para el retorno."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -56,7 +204,7 @@
     <div class="container nav-inner">
       <a href="#inicio" class="brand-lockup" aria-label="Panamá Transports and Tours PTT">
         <span class="brand-logo-badge">
-          <img src="assets/img/logo-ptt.png" alt="Logo oficial Panamá Transports and Tours PTT" width="44" height="44" />
+          <img src="/assets/img/logo-ptt.png" alt="Logo oficial Panamá Transports and Tours PTT" width="44" height="44" />
         </span>
         <div class="brand-text">
           <span class="brand-name">PTT Panamá</span>
@@ -293,7 +441,7 @@
         <aside class="quote-receipt-card" aria-live="polite">
           <div class="receipt-head">
             <div class="receipt-brand-row">
-              <img src="assets/img/logo-ptt-transparent.png" alt="PTT Panamá" class="receipt-brand-logo" width="38" height="38" />
+              <img src="/assets/img/logo-ptt-transparent.png" alt="PTT Panamá" class="receipt-brand-logo" width="38" height="38" />
               <h3 data-i18n="receiptTitle">Tu Solicitud de Cotización</h3>
             </div>
             <span class="receipt-ref-badge tabular" id="quote-ref-badge">Ref. PTT-26</span>
@@ -383,12 +531,12 @@
       <div>
         <span class="eyebrow" data-i18n="aboutEyebrow">100% AGENCIA PANAMEÑA</span>
         <h2 class="section-title" data-i18n="aboutTitle">Más de 5 Años Creando Recuerdos Inolvidables en Panamá</h2>
-        <p data-i18n="aboutP1"></p>
-        <p data-i18n="aboutP2"></p>
+        <p data-i18n="aboutP1">En Panamá Transports and Tours (PTT) somos una empresa 100% panameña dedicada a mostrar lo mejor de nuestro país con puntualidad ejecutiva, seguridad y calidez local.</p>
+        <p data-i18n="aboutP2">Desde traslados 24/7 en Tocumen (PTY) y llegadas al Puerto de Cruceros de Colón hasta días inolvidables en San Blas, el Canal y el Valle de Antón — siempre con cotización directa y personalizada por WhatsApp.</p>
         <ul class="about-bullets" id="about-bullets"></ul>
       </div>
       <div class="about-visual about-visual-real">
-        <img src="assets/img/real/real-viajeros-costa.jpg" alt="Equipo PTT Panamá con viajeros reales frente al mar" loading="lazy" />
+        <img src="/assets/img/real/real-viajeros-costa.jpg" alt="Equipo PTT Panamá con viajeros reales frente al mar" loading="lazy" />
         <div class="about-stat-badge">
           <strong>4.9 ★ · 24/7</strong>
           <span>Panamá Transports and Tours</span>
@@ -415,7 +563,32 @@
         <span class="eyebrow" data-i18n="faqEyebrow">PREGUNTAS FRECUENTES</span>
         <h2 class="section-title" data-i18n="faqTitle">Todo Lo Que Debes Saber Antes de Viajar</h2>
       </div>
-      <div class="faq-list" id="faq-list"></div>
+      <div class="faq-list" id="faq-list">
+        <details class="faq-item" open>
+          <summary><span>¿Ofrecen traslados privados 24/7 desde el Aeropuerto de Tocumen (PTY) y qué pasa si mi vuelo se retrasa?</span><span class="faq-plus">+</span></summary>
+          <p>Sí. Operamos traslados privados las 24 horas, los 7 días de la semana desde el Aeropuerto Internacional de Tocumen (PTY) hacia hoteles, Airbnb y residencias en Ciudad de Panamá, playas y puertos de cruceros. Monitoreamos tu número de vuelo en tiempo real y ajustamos la llegada de tu chofer sin cargos adicionales por demora.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>¿Qué incluyen los tours privados al Canal de Panamá, Casco Antiguo, San Blas y Lago Gatún?</span><span class="faq-plus">+</span></summary>
+          <p>Todos nuestros tours privados incluyen recogida y retorno puerta a puerta en tu hotel, Airbnb, aeropuerto o puerto en vehículos ejecutivos con aire acondicionado (como nuestra Honda Odyssey VIP), conductor-guía local bilingüe (español/inglés), agua fría y paradas fotográficas flexibles a tu ritmo. En tours como San Blas e Isla de los Monos coordinamos además lancha local, entradas comarcales e itinerario completo.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>¿Tienen tours diseñados para escalas (Stopover / Layover) en el Aeropuerto de Tocumen (PTY)?</span><span class="faq-plus">+</span></summary>
+          <p>Sí. Si tienes una escala de 6 horas o más en Tocumen (PTY) o un Copa Stopover en Panamá, organizamos recorridos a medida al Canal de Panamá (Miraflores), Casco Antiguo, Calzada de Amador, Albrook Mall o Lago Gatún con recogida y regreso puntual garantizado a la terminal. Tu equipaje viaja resguardado de forma segura dentro de tu vehículo privado.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>¿Cómo puedo cotizar y reservar mi traslado o tour privado por WhatsApp?</span><span class="faq-plus">+</span></summary>
+          <p>Usa nuestro cotizador en esta web para elegir tu ruta o tour, fecha, cantidad de personas y forma de pago preferida (PayPal, tarjeta, Yappy, transferencia ACH o efectivo USD), o escríbenos directo al WhatsApp +507 6997-5382. Respondemos en minutos 24/7 con tu tarifa exacta sin intermediarios y confirmación inmediata.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>¿Hacen recogidas en el Puerto de Cruceros de Colón y Terminal de Amador?</span><span class="faq-plus">+</span></summary>
+          <p>Sí. Recibimos pasajeros directamente en el Puerto de Cruceros de Colón (Colón 2000 / Home Port) y en la Terminal de Cruceros de Amador (Pacífico) tanto para excursiones privadas con regreso puntual garantizado al barco como para traslados hacia hoteles y Aeropuerto de Tocumen (PTY).</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>¿Qué necesito llevar para el tour a San Blas (Guna Yala)?</span><span class="faq-plus">+</span></summary>
+          <p>Es obligatorio presentar tu pasaporte original físico (cédula original solo para ciudadanos o residentes panameños) en el puesto de control comarcal. Lleva bloqueador biodegradable, traje de baño, toalla y ropa seca para el retorno.</p>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -444,7 +617,7 @@
         <div class="footer-col">
           <div class="brand-lockup" style="margin-bottom: 14px;">
             <span class="brand-logo-badge brand-logo-badge-lg">
-              <img src="assets/img/logo-ptt.png" alt="Logo oficial Panamá Transports and Tours PTT" width="48" height="48" />
+              <img src="/assets/img/logo-ptt.png" alt="Logo oficial Panamá Transports and Tours PTT" width="48" height="48" />
             </span>
             <div class="brand-text">
               <span class="brand-name">Panamá Transports and Tours</span>
@@ -493,7 +666,7 @@
     <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
     <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">‹</button>
     <figure class="lightbox-figure">
-      <img id="lightbox-img" src="assets/img/real/real-colon-odyssey.jpg" alt="" />
+      <img id="lightbox-img" src="/assets/img/real/real-colon-odyssey.jpg" alt="" />
       <figcaption>
         <span class="lightbox-tag" id="lightbox-tag"></span>
         <span id="lightbox-caption"></span>
@@ -506,6 +679,6 @@
   <div class="floating-quote-bar" id="floating-quote-bar"></div>
   <div class="toast-notification" id="toast-notification" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.js?v=20261202c"></script>
+  <script type="module" src="/assets/js/app.js?v=20261202d"></script>
 </body>
 </html>
