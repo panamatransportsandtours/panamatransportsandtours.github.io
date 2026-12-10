@@ -18,14 +18,14 @@ import {
   REAL_GALLERY,
   TESTIMONIALS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202h';
+} from './data.js?v=20261210a';
 import { Panama3DScene } from './scene3d.js?v=20261202h';
 import {
   buildQuoteText,
   createInitialQuoteState,
   renderQuoteReceiptHTML,
   summarizeQuote,
-} from './quote.js?v=20261202h';
+} from './quote.js?v=20261210a';
 import './quick-quote.js?v=20261202f';
 
 const initialPageLang =
@@ -1216,7 +1216,7 @@ function renderPaymentsSection() {
   const activeMethods = PAYMENT_METHODS.filter((m) => m.enabled);
 
   const brandChips = {
-    card: ['VISA', 'Mastercard', 'Amex'],
+    card: ['PágueloFácil', 'VISA', 'Mastercard', 'POS'],
     yappy: ['Yappy', 'Banco General'],
     ach: ['Banco General', 'ACH', 'ACH Xpress'],
     cash: ['USD $', 'Panamá'],
@@ -1228,8 +1228,13 @@ function renderPaymentsSection() {
   host.innerHTML = activeMethods
     .map((m) => {
       const isSelected = appState.quote.paymentMethod === m.id;
+      const directBtn = m.checkoutUrl
+        ? `<a href="${m.checkoutUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-paypal btn-sm btn-block" id="card-paguelofacil-direct">${t.payNowCard}</a>`
+        : m.paypalUrl
+          ? `<a href="${m.paypalUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-paypal btn-sm btn-block" id="card-paypal-direct">${t.payNowPaypal}</a>`
+          : '';
       return `
-        <article class="payment-card ${isSelected ? 'is-selected' : ''} ${m.paypalUrl ? 'payment-card-featured' : ''}">
+        <article class="payment-card ${isSelected ? 'is-selected' : ''} ${m.checkoutUrl || m.paypalUrl ? 'payment-card-featured' : ''}">
           <div class="payment-card-top">
             <span class="payment-card-icon" aria-hidden="true">${m.icon}</span>
             <span class="payment-card-badge">${m.badge[lang]}</span>
@@ -1240,11 +1245,7 @@ function renderPaymentsSection() {
             ${(brandChips[m.id] || []).map((c) => `<span>${c}</span>`).join('')}
           </div>
           <div class="payment-card-actions">
-            ${
-              m.paypalUrl
-                ? `<a href="${m.paypalUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-paypal btn-sm btn-block" id="card-paypal-direct">${t.payNowPaypal}</a>`
-                : ''
-            }
+            ${directBtn}
             <button type="button" class="btn btn-outline btn-sm btn-block" data-select-payment-card="${m.id}">
               ${lang === 'es' ? `Cotizar pagando con ${m.shortLabel.es}` : `Quote with ${m.shortLabel.en}`}
             </button>

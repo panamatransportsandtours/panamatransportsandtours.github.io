@@ -12,7 +12,7 @@ import {
   PAYMENT_METHODS,
   QUOTE_ADDONS,
   TRANSFER_ROUTES,
-} from './data.js?v=20261202h';
+} from './data.js?v=20261210a';
 
 const AIRLINE_CODES = {
   CM: 'Copa Airlines',
@@ -391,9 +391,11 @@ export function renderQuoteReceiptHTML(state, summary, lang) {
         <span>${t.btnSendWhatsapp}</span>
       </a>
       ${
-        activePay?.paypalUrl
-          ? `<a id="quote-paypal-link" class="btn btn-paypal btn-sm btn-block" href="${activePay.paypalUrl}" target="_blank" rel="noopener noreferrer">${t.payConfirmedPaypal}</a>`
-          : ''
+        activePay?.checkoutUrl
+          ? `<a id="quote-card-link" class="btn btn-paypal btn-sm btn-block" href="${activePay.checkoutUrl}" target="_blank" rel="noopener noreferrer">${t.payConfirmedCard}</a>`
+          : activePay?.paypalUrl
+            ? `<a id="quote-paypal-link" class="btn btn-paypal btn-sm btn-block" href="${activePay.paypalUrl}" target="_blank" rel="noopener noreferrer">${t.payConfirmedPaypal}</a>`
+            : ''
       }
       <div class="receipt-secondary-actions">
         <a id="quote-mail-link" class="btn btn-outline btn-sm" href="${mailHref}">${t.btnSendEmail}</a>
